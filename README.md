@@ -3,8 +3,7 @@
 A comprehensive React.js portfolio showcasing 6 modern web applications built during my frontend development internship. Each project demonstrates different aspects of modern web development, from CRUD operations to real-time data integration and advanced UI/UX features.
 
 ## 🚀 Live Demo
-
-Visit the portfolio: [Live Demo Link](https://frontend-internship-2025.netlify.app) *(Deploy URL here)*
+(https://frontend-internship-2025.netlify.app) 
 
 ## 📁 Projects Overview
 
